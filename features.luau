@@ -17,7 +17,6 @@ function handlers.season(...)
 	end
 	
 	seasonrun = true
-	print(1)
 	
 	task.spawn(function()
 		while actives.season == true do
@@ -47,7 +46,7 @@ end
 
 function handlers.presents(...)
 	if presentsrun then
-		return print("presents already running")
+		return
 	end
 
 	local function findPresents()
