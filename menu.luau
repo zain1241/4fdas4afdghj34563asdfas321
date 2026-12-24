@@ -245,7 +245,7 @@ function menu.client_menu(features)
 		},
 		
 		gradient = {
-			colors = { Color3.fromRGB(14, 14, 22), Color3.fromRGB(19, 19, 22) },
+			colors = { Color3.fromRGB(14, 14, 15), Color3.fromRGB(25, 25, 27) },
 			rotation = -90,
 		},
 	})
@@ -269,7 +269,7 @@ function menu.client_menu(features)
 			},
 			
 			gradient = {
-				colors = { Color3.fromRGB(20, 19, 26), Color3.fromRGB(17, 16, 26) },
+				colors = { Color3.fromRGB(14, 14, 15), Color3.fromRGB(29, 29, 31) },
 				rotation = -75,
 			},
 		})
@@ -420,9 +420,9 @@ function menu.client_menu(features)
 				
 				gradient = {
 					colors = {
-						{ 0, Color3.fromRGB(49, 32, 109) },
-						{ 0.5, Color3.fromRGB(58, 31, 90) },
-						{ 1, Color3.fromRGB(31, 23, 56) },
+						{ 0, Color3.fromRGB(34, 34, 36) },
+						{ 0.5, Color3.fromRGB(48, 48, 52) },
+						{ 1, Color3.fromRGB(34, 34, 36) },
 					},
 					rotation = 0,
 				},
@@ -431,7 +431,7 @@ function menu.client_menu(features)
 			local icon = menu.frame({
 				class = "ImageLabel",
 				Image = "rbxassetid://" .. tab.image,
-				Size = UDim2.new(0.33, 0, 0.58, 0),
+				Size = UDim2.new(0.33, 0, 0.79, 0),
 				ScaleType = Enum.ScaleType.Fit,
 				BackgroundTransparency = 1,
 				LayoutOrder = 0,
@@ -482,7 +482,7 @@ function menu.client_menu(features)
 				Text = "",
 				AutoButtonColor = false,
 				Size = UDim2.new(0.325, 0, 0.088, 0),
-				BackgroundColor3 = Color3.fromRGB(28, 28, 40),
+				BackgroundColor3 = Color3.fromRGB(34, 34, 36),
 				BorderSizePixel = 0,
 				LayoutOrder = order,
 				ZIndex = 5,
@@ -517,7 +517,7 @@ function menu.client_menu(features)
 				AutoButtonColor = false,
 				Size = UDim2.new(0.143, 0, 0.76, 0),
 				Position = UDim2.new(0.809, 0, 0.1, 0),
-				BackgroundColor3 = Color3.fromRGB(19, 19, 27),
+				BackgroundColor3 = Color3.fromRGB(23, 23, 24),
 				BorderSizePixel = 0,
 				ZIndex = 6,
 				Parent = button,
@@ -527,7 +527,7 @@ function menu.client_menu(features)
 			
 			local check = menu.frame({
 				class = "ImageLabel",
-				Image = "rbxassetid://16627129323",
+				Image = "rbxassetid://"..find.data.client_menu["check_image"],
 				Size = UDim2.new(0.8, 0, 0.8, 0),
 				Position = UDim2.new(0.5, 0, 0.5, 0),
 				AnchorPoint = Vector2.new(0.5, 0.5),
