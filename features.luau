@@ -15,9 +15,9 @@ function handlers.season(...)
 	if seasonrun then
 		return
 	end
-	
+
 	seasonrun = true
-	
+
 	task.spawn(function()
 		while actives.season == true do
 			local success, err = pcall(function()
@@ -29,17 +29,17 @@ function handlers.season(...)
 				assert(remotes, "Remotes not found")
 				local remote = remotes:WaitForChild("ClaimAll", 3)
 				assert(remote, "ClaimAll not found")
-				
+
 				remote:InvokeServer()
 			end)
-			
+
 			if not success then
 				warn("season error:", err)
 			end
-			
+
 			task.wait(math.random(9, 17))
 		end
-		
+
 		seasonrun = false
 	end)
 end
